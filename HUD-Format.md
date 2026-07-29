@@ -45,6 +45,35 @@ status:
 
 `layer` decides what draws over what: higher wins. Ties keep config order.
 
+## Where things land on screen
+
+Three coordinate systems, nested, each measured from the one above it:
+
+```
+   x ──────────────────────────────────►
+ y ┌───────────────────────────────────┐
+ │ │        ┌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌  hud: x/y in PERCENT of the screen
+ │ │        ╎   ┌───────────────────────  layout: x/y in PIXELS from the hud
+ ▼ │        ╎   │  ████ 20/20   ┌────────  element: x/y in PIXELS from the layout
+   │        ╎   │  ██████████   │
+   │        ╎   │
+   │
+   │                                   │
+   └───────────────────────────────────┘
+```
+
+- **`huds/`** places a hud with **percentages**, so it holds its position at any resolution.
+- **`layouts/`** and the elements inside them use **pixels**, so a bar and its label stay glued
+  together no matter where the hud sits.
+- **Y grows downward.** `y: 16` is sixteen pixels lower, not higher.
+- Negative values are allowed and useful — `y: -10` lifts an element above its layout origin.
+
+For a HUD anchored to the bottom or the right, put the hud at `x: 90` or `y: 95` and give its
+elements negative offsets, rather than trying to compute an absolute position.
+
+`align` on a text element decides which part of the text sits at its `x`: `left` starts there,
+`center` is centred on it, `right` ends there.
+
 ## Values
 
 Anything in square brackets is a value. The engine resolves a lot of them by itself, with no other

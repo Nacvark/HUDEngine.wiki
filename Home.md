@@ -21,13 +21,16 @@ There are no required dependencies. PlaceholderAPI is used if present and ignore
 
 | Page | What is on it |
 |---|---|
-| [How a HUD is built](HUD-Format) | folders, huds, layouts, elements, values, conditions |
+| [How a HUD is built](HUD-Format) | folders, huds, layouts, elements, coordinates, values, conditions |
 | [Fonts](Fonts) | using your own TTF, and which fonts survive eight pixels |
-| [Boss bars](Boss-Bars) | sharing the screen with other plugins that use boss bars |
+| [config.yml](Configuration) | every option the plugin itself takes |
 | [Resource pack](Resource-Pack) | getting the pack to players, hiding the vanilla HUD |
+| [Boss bars](Boss-Bars) | sharing the screen with other plugins that use boss bars |
 | [Commands](Commands) | commands and permissions |
-| [API](API) | publishing values and compass points from your own plugin |
+| [Performance](Performance) | what costs what, and the one setting worth touching |
+| [Coming from BetterHud](From-BetterHud) | what carries over and what does not |
 | [Troubleshooting](Troubleshooting) | what the errors mean |
+| [API](API) | publishing values and compass points from your own plugin |
 
 ## Editing
 
