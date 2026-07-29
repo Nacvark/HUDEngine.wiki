@@ -14,7 +14,7 @@
 
 **Русский**
 
-- [Установка плагина](Установка плагина)
+- [Установка плагина](Installing plugin)
 - [Из чего состоит HUD](HUD-Format-RU)
 - [Шрифты](Fonts-RU)
 - [config.yml](Configuration-RU)
