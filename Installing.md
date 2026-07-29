@@ -1,27 +1,47 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Home-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Установка)
 
-# HUDEngine
+# HUDEngine — getting started
 
 A server-side HUD engine for Paper and Folia. Players install nothing: the plugin builds a resource
-pack, the server sends it, and the HUD appears.
+pack, the server sends it, and the HUD appears. There are no required dependencies; PlaceholderAPI is
+used if present and ignored if not.
 
-## Install
+**1.** Put the jar in `plugins/` and start the server. On first start the plugin writes an example HUD
+into `plugins/HUDEngine/` and compiles it, so there is something on screen before you configure
+anything.
 
-Drop the jar in `plugins/` and start the server. On first start the plugin writes an example HUD into
-`plugins/HUDEngine/` and compiles it, so there is something on screen before you change anything.
+**2.** The plugin creates its own `HUDEngine` folder, and `build/HUDEngine.zip` appears inside it —
+that is the compiled resource pack. It is not sent to players yet: how it gets to them is your choice,
+and it is covered on [Resource pack](Resource-Pack).
+
+To check the plugin works without setting up delivery at all, drop that archive into
+`.minecraft/resourcepacks`, enable it in the client, and join the server. It is an ordinary resource
+pack, no different from what a player would receive.
 
 ![Starter HUD](starter-hud.png)
 
-The pack lands in `plugins/HUDEngine/build/HUDEngine.zip`. Nothing sends it to players yet — that is
-the one decision you have to make, and it is on the [Resource pack](Resource-Pack) page.
+**3.** Now start on the YAML configuration, which the rest of this wiki covers. After an edit, run
+`/hudengine reload`.
 
-There are no required dependencies. PlaceholderAPI is used if present and ignored if not.
+A reload picks up every HUD config — `huds/`, `layouts/`, `images/`, `texts/`, `heads/`, `compasses/`,
+`points/` — and from `config.yml` the whole `pack` section, `hide-vanilla-hud`, `huds.default`,
+`compass` and `language`.
+
+A server restart is only needed for `huds.tick-period`, `huds.disable-for-bedrock`, `skins`,
+`resource-pack` and `metrics`, which are read once at startup.
+
+_Note: text and X positions update immediately, while images, fonts and Y positions need a new
+resource pack, which means the player has to rejoin. Horizontal placement is worked out as the HUD is
+drawn; the vertical position is baked into the pack's own font._
+
+_Adding a character to a `pattern` that the HUD did not use before — writing something in Russian for
+the first time, say — also means a new pack: the old one carries no glyph for it._
 
 ## Where to go next
 
 | Page | What is on it |
 |---|---|
-| [How a HUD is built](HUD-Format) | folders, huds, layouts, elements, coordinates, values, conditions |
+| [How a HUD is built](HUD-Format) | building a HUD of your own, start to finish |
 | [Fonts](Fonts) | using your own TTF, and which fonts survive eight pixels |
 | [config.yml](Configuration) | every option the plugin itself takes |
 | [Resource pack](Resource-Pack) | getting the pack to players, hiding the vanilla HUD |
@@ -31,8 +51,3 @@ There are no required dependencies. PlaceholderAPI is used if present and ignore
 | [Coming from BetterHud](From-BetterHud) | what carries over and what does not |
 | [Troubleshooting](Troubleshooting) | what the errors mean |
 | [API](API) | publishing values and compass points from your own plugin |
-
-## Editing
-
-Change a config and run `/hudengine reload`. Text and positions update immediately. New images, fonts
-or moved elements need players to rejoin, because that is when a client picks up a new pack.

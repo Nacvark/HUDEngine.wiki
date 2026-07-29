@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Resource-Pack-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Раздача-ресурспака)
 
 # Resource pack
 

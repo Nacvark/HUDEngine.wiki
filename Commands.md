@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Commands-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Команды)
 
 # Commands and permissions
 

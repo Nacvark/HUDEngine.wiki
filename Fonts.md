@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Fonts-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Добавление-шрифтов)
 
 # Fonts
 

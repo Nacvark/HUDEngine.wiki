@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Configuration-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Настройка-config.yml)
 
 # config.yml
 

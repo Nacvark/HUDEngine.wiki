@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Performance-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Производительность)
 
 # Performance
 

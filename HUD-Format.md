@@ -1,49 +1,90 @@
-🌎 Choose language: **EN — English** · [RU — Русский](HUD-Format-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Создание-HUD)
 
 # How a HUD is built
 
-Four kinds of file, each in its own folder:
+A HUD is put together across four kinds of folder:
 
-| Folder | Answers |
+| Folder | Purpose |
 |---|---|
-| `huds/` | which layouts make up a HUD, and where on screen |
-| `layouts/` | which elements are in it, and where relative to that spot |
-| `images/`, `texts/`, `heads/`, `compasses/` | what each element is |
-| `assets/`, `fonts/` | the actual PNG and TTF files |
+| `huds/` | which layouts a HUD contains, and its X/Y on screen (%) |
+| `layouts/` | every element in it, and their X/Y relative to that spot (pixels) |
+| `images/`, `texts/`, `heads/`, `compasses/` | what each element is and what it does |
+| `assets/`, `fonts/` | the PNG and TTF files themselves |
 
-Read it outside in. A **hud** is placed on the screen, a **layout** is placed inside the hud, an
-**element** is placed inside the layout.
+Start by deciding which assets you need and putting them in `assets/`. Subfolders work, but then the
+path has to be spelled out wherever the file is named.
+
+Then describe an element in `images/`:
 
 ```yaml
-# huds/default.yml — put the "status" layout in the top left corner
-status:
-  layouts:
-    1:
-      name: status
-      x: 2      # percent of screen width
-      y: 4      # percent of screen height
+# images/panel.yml
+panel:
+  file: panel.png
+  setting:
+    scale: 1
 ```
 
-Percentages, not pixels, so the HUD stays put whatever resolution the player runs.
+_Bars — `type: listener` — are covered further down._
+
+Now register the layout in `huds/`, before it exists:
 
 ```yaml
-# layouts/main.yml — what is in it, in pixels from that corner
-status:
+# huds/test.yml
+test:
+  layouts:
+    1:
+      name: test
+      x: 2
+      y: 2
+```
+
+`x` and `y` here are **percentages of the screen**, not pixels, so the HUD holds its place at any
+resolution and any GUI scale. Horizontally:
+
+_0 — against the left edge_
+_50 — centred_
+_100 — against the right edge._
+
+That is an origin, not an alignment: at `x: 100` the HUD starts at the right edge and anything drawn
+to the right of it goes off screen. To hang a HUD off the right edge, use `x: 90` and negative offsets
+on its elements.
+
+Finally the layout, where the elements are gathered and spaced against each other:
+
+```yaml
+# layouts/test.yml
+test:
   x: 0
   y: 0
+  images:
+    1:
+      name: panel
+      x: 50
+      y: 5
+      layer: 0
   texts:
     1:
       name: default          # a font from texts/
+      pattern: "Health"
+      x: 20
+      y: 5
+      scale: 1
+      color: green
+      align: left
+      layer: 1
+    2:
+      name: default
       pattern: "[health]/[max_health]"
       x: 20
-      y: 0
+      y: 10
       scale: 1
       color: white
       align: left
       layer: 1
 ```
 
-`layer` decides what draws over what: higher wins. Ties keep config order.
+`layer` decides what draws over what: the higher the number, the higher the priority. Ties keep config
+order.
 
 ## Where things land on screen
 
@@ -118,7 +159,7 @@ Watch the size: the height is the font's scale times this one, and under five pi
 readable. The engine warns when that happens rather than letting you wonder why the numbers look like
 smudges. See [Fonts](Fonts).
 
-## Images and bars
+## Making bars
 
 An image is a sprite. Add `type: listener` and it becomes a bar: the engine slices it into `split`
 steps and picks one from a value over a maximum.
@@ -134,7 +175,7 @@ bar_health:
     scale: 1
     listener:
       value: "health"
-      max: "max_health"    # a value name, or just a number like "20"
+      max: "max_health"    # either a value that holds the maximum ("max_health"), or a fixed number ("20")
 ```
 
 ## Conditions
@@ -149,10 +190,10 @@ images:
     name: bar_air
     x: 20
     y: 16
-    condition: is_swimming     # only while swimming
+    condition: is_swimming     # appears only while swimming
 ```
 
-That is the whole mechanism. No code, no API.
+The basic values need nothing else: no code, no API, all handled inside the engine.
 
 <details>
 <summary><b>🎥 A condition in action</b></summary>

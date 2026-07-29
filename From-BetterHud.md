@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](From-BetterHud-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Переход-с-BetterHud)
 
 # Coming from BetterHud
 

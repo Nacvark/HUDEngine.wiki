@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](API-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Добавление-API)
 
 # API
 

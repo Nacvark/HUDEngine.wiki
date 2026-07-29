@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Troubleshooting-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Если-что-то-не-так)
 
 # Troubleshooting
 

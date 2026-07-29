@@ -1,4 +1,4 @@
-🌎 Choose language: **EN — English** · [RU — Русский](Boss-Bars-RU)
+🌎 Choose language: **EN — English** · [RU — Русский](Боссбары)
 
 # Boss bars
 
