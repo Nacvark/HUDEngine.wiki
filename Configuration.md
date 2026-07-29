@@ -37,7 +37,6 @@ past a hundred players. See [Performance](Performance).
 | `min-format` / `max-format` | `46` / `99` | the resource pack format range the archive declares. `46` is 1.21.4 |
 | `boss-bar-color` | `yellow` | which colour the HUD rides on. See [Boss bars](Boss-Bars) |
 | `boss-bar-line` | `1` | which boss bar line the HUD is built for. See [Boss bars](Boss-Bars) |
-| `hide-vanilla-level-text` | `false` | hide the experience level number above the hotbar |
 | `extra-chars` | `""` | characters added to every font beyond the scripts it declares, for symbols outside any alphabet: `"⚔✦❤"` |
 | `output` | `""` | where to write the pack. Empty means `build/HUDEngine.zip`. Point it at a web server's directory to serve from there |
 | `write-tree` | `false` | also write the pack unpacked, for inspection |
@@ -62,6 +61,7 @@ hide-vanilla-hud:
   crosshair: false
   effects: false
   jump-bar: false
+  level-text: false
 ```
 
 An unknown name is reported rather than ignored, so `hearts: true` tells you it should have been

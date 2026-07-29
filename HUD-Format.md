@@ -154,6 +154,15 @@ images:
 
 That is the whole mechanism. No code, no API.
 
+<details>
+<summary><b>🎥 A condition in action</b></summary>
+
+**▶️ Click the image to watch the demonstration on YouTube**
+
+[![A condition in action](https://img.youtube.com/vi/OFlJRXtVY-4/maxresdefault.jpg)](https://youtu.be/OFlJRXtVY-4)
+
+</details>
+
 ## Player head
 
 ```yaml

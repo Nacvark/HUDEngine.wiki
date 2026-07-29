@@ -34,12 +34,10 @@ hide-vanilla-hud:
 ```
 
 Доступны: `health`, `food`, `armor`, `air`, `experience-bar`, `hotbar`, `crosshair`, `effects`,
-`jump-bar`. Число уровня опыта отдельно, потому что это текст, а не спрайт:
+`jump-bar`, `level-text`.
 
-```yaml
-pack:
-  hide-vanilla-level-text: true
-```
+`level-text` — это число уровня опыта над хотбаром. Единственный пункт, который является текстом, а
+не спрайтом, поэтому его скрывает шейдер, а не пак, — но включается он там же, где остальные.
 
 ![Ванильный HUD скрыт](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/vanilla-hidden.png)
 

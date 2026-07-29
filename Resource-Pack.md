@@ -34,12 +34,11 @@ hide-vanilla-hud:
 ```
 
 Available: `health`, `food`, `armor`, `air`, `experience-bar`, `hotbar`, `crosshair`, `effects`,
-`jump-bar`. The experience level number is separate, since it is text rather than a sprite:
+`jump-bar`, `level-text`.
 
-```yaml
-pack:
-  hide-vanilla-level-text: true
-```
+`level-text` is the experience level number above the hotbar. It is the only one that is text rather
+than a sprite, so the shader hides it instead of the pack, but it is switched on in the same place as
+the rest.
 
 ![Vanilla hidden](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/vanilla-hidden.png)
 

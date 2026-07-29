@@ -155,6 +155,15 @@ images:
 
 Это весь механизм. Ни кода, ни API.
 
+<details>
+<summary><b>🎥 Condition в действии</b></summary>
+
+**▶️ Нажмите на изображение, чтобы посмотреть демонстрацию на YouTube**
+
+[![Condition в действии](https://img.youtube.com/vi/OFlJRXtVY-4/maxresdefault.jpg)](https://youtu.be/OFlJRXtVY-4)
+
+</details>
+
 ## Голова игрока
 
 ```yaml

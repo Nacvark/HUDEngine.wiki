@@ -17,15 +17,44 @@ fancy:
     - russia
 ```
 
+The `file` line is what actually puts the font to work. Dropping a TTF into `fonts/` does nothing on
+its own — an entry in `texts/` has to name it. Nothing about the result says otherwise: the text
+still renders, in the vanilla font, looking exactly as it did before. The engine warns about a font
+file that nothing names:
+
+```
+WARN: fonts/font.ttf: is not used by anything. A font file is only drawn from once an entry in
+texts/ names it, for example "file: font.ttf"
+```
+
 | Key | What it does |
 |---|---|
 | `file` | a file in `fonts/`. Omit it to use vanilla glyphs only |
 | `scale` | glyph height in pixels. `8` is the size vanilla draws at |
 | `merge-default-bitmap` | `true` (default) uses vanilla glyphs first and lets the file fill only what they do not cover — right when the point is a missing script. `false` draws every character from the file — right when the point is a different look |
-| `include` | which scripts to build into the pack. Without it you get ASCII and nothing else |
+| `include` | which scripts to build into the pack, on top of what your patterns already use |
 
 Known `include` names: `russia`, `greece`, `japan`, `china`, `korean`, `thailand`, `hebrew`, `arab`,
 `hindi`, `bengal`, `cyrillic-full`.
+
+## What ends up in the pack
+
+**Anything you type straight into a `pattern` is built in automatically**, whatever alphabet it is
+in. Writing `pattern: "Привет [health]"` gives you those letters with no further configuration —
+they are in the config, so there is no reason to declare them twice.
+
+`include` is for characters that only turn up while the server runs, which cannot be known when the
+pack is built:
+
+- what a placeholder returns — a player name, a rank, a quest title
+- what another plugin publishes through the [API](API)
+- text from a language file you have not written into a pattern
+
+So a HUD whose Russian is all written in the configs needs nothing. A HUD that shows
+`[papi:player_title]`, and the titles are Russian, needs `include: russia`.
+
+`pack.extra-chars` in `config.yml` does the same for individual symbols outside any alphabet:
+`"⚔✦❤"`.
 
 `russia` is the living Cyrillic alphabet. `cyrillic-full` is the whole Unicode block including Old
 Church Slavonic, which almost nobody needs and which forces a font file for glyphs vanilla has no
