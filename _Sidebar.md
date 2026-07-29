@@ -1,6 +1,6 @@
 **English**
 
-- [Home](Home)
+- [Installing plugin](Home)
 - [How a HUD is built](HUD-Format)
 - [Fonts](Fonts)
 - [config.yml](Configuration)
@@ -14,7 +14,7 @@
 
 **Русский**
 
-- [Начало](Home-RU)
+- [Установка плагина](Home-RU)
 - [Из чего состоит HUD](HUD-Format-RU)
 - [Шрифты](Fonts-RU)
 - [config.yml](Configuration-RU)
