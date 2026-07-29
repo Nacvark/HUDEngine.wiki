@@ -1,6 +1,6 @@
 **English**
 
-- [Installing](Home)
+- [Installing](Installing)
 - [How a HUD is built](HUD-Format)
 - [Fonts](Fonts)
 - [config.yml](Configuration)
