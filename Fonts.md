@@ -85,6 +85,8 @@ Every font gets a line in the console when the pack is built:
 font default   vanilla=0 overrides=4 file=260 unavailable=4
 ```
 
+![The compile report](compile-report.png)
+
 | Column | Meaning |
 |---|---|
 | `vanilla` | glyphs taken from the bundled vanilla sheets |

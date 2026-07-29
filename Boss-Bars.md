@@ -36,10 +36,8 @@ HUDEngine adds its bar at the lowest join priority so it usually gets there firs
 stack below it.
 
 Where that does not happen — a plugin showing a bar to someone who was already online when HUDEngine
-started, or one that beats us to it on join — the HUD sits 17 pixels lower than it should. Restarting
-the plugin or having the player rejoin puts it back.
-
-![The HUD pushed down a line](boss-bar-shift.png)
+started, or one that beats us to it on join — the HUD sits one line lower than it should, 19 pixels.
+Restarting the plugin or having the player rejoin puts it back.
 
 If another plugin holds the top line **permanently**, tell the pack about it:
 
@@ -50,6 +48,12 @@ pack:
 
 Count one per bar that is always above ours. Reload, then rejoin, since this changes the pack and a
 client only reads a new pack on connect.
+
+The correction is exact: the HUD returns to the position its configuration asks for, rather than
+moving further. Another plugin's bar keeps the top line, the HUD sits under it, and neither is aware
+of the other:
+
+![Another plugin's boss bar above the HUD](boss-bar-with-other.png)
 
 ## What this does not fix
 
