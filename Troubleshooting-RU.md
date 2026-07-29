@@ -15,7 +15,7 @@ layouts/main -> images -> 1: refers to "barr", which no file in images/ defines.
 Читается как путь: файл `layouts/main.yml`, секция `images`, запись `1`. На опечатку будет подсказка:
 движок сравнивает с тем, что вы объявили на самом деле.
 
-![Ошибка проверки](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/validation-error.png)
+![Ошибка проверки](validation-error.png)
 
 Провалившаяся компиляция не роняет плагин. `/hudengine reload` продолжает работать, поэтому файл можно
 поправить и перезагрузить, а не перезапускать сервер.

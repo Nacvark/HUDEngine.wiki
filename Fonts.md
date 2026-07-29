@@ -75,7 +75,7 @@ because it decides which ones can work at all:
 If a decorative font is the point, raise `scale` so it has more pixels to live in, and look at it in
 game before committing to it.
 
-![Vanilla glyphs and a TTF](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/fonts-ttf.png)
+![Vanilla glyphs and a TTF](fonts-ttf.png)
 
 ## Reading the compile report
 

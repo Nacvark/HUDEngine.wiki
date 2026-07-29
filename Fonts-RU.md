@@ -73,7 +73,7 @@ texts/ names it, for example "file: font.ttf"
 Если декоративный шрифт принципиален — поднимайте `scale`, чтобы ему хватило пикселей, и посмотрите
 результат в игре, прежде чем оставлять.
 
-![Ванильные глифы и TTF](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/fonts-ttf.png)
+![Ванильные глифы и TTF](fonts-ttf.png)
 
 ## Как читать отчёт компиляции
 

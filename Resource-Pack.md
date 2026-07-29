@@ -40,7 +40,7 @@ Available: `health`, `food`, `armor`, `air`, `experience-bar`, `hotbar`, `crossh
 than a sprite, so the shader hides it instead of the pack, but it is switched on in the same place as
 the rest.
 
-![Vanilla hidden](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/vanilla-hidden.png)
+![Vanilla hidden](vanilla-hidden.png)
 
 One caveat: if you send other resource packs too, one of them can put those sprites back. If hidden
 things reappear, `resource-pack.position` is the setting to change.

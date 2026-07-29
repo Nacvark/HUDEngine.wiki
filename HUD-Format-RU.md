@@ -191,7 +191,7 @@ simple:
     point: { name: compass_marker.png, scale: 1 }
 ```
 
-![Компас](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/compass.png)
+![Компас](compass.png)
 
 Постоянные точки лежат в `points/`:
 

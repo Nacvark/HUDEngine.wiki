@@ -39,7 +39,7 @@ Where that does not happen — a plugin showing a bar to someone who was already
 started, or one that beats us to it on join — the HUD sits 17 pixels lower than it should. Restarting
 the plugin or having the player rejoin puts it back.
 
-![The HUD pushed down a line](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/boss-bar-shift.png)
+![The HUD pushed down a line](boss-bar-shift.png)
 
 If another plugin holds the top line **permanently**, tell the pack about it:
 
