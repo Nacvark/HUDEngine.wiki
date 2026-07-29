@@ -10,7 +10,7 @@ pack, the server sends it, and the HUD appears.
 Drop the jar in `plugins/` and start the server. On first start the plugin writes an example HUD into
 `plugins/HUDEngine/` and compiles it, so there is something on screen before you change anything.
 
-![Starter HUD](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/02-starter.png)
+![Starter HUD](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/starter-hud.png)
 
 The pack lands in `plugins/HUDEngine/build/HUDEngine.zip`. Nothing sends it to players yet — that is
 the one decision you have to make, and it is on the [Resource pack](Resource-Pack) page.

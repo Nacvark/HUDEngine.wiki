@@ -182,7 +182,7 @@ simple:
     point: { name: compass_marker.png, scale: 1 }
 ```
 
-![Compass](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/03-compass.png)
+![Compass](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/compass.png)
 
 Fixed points go in `points/`:
 

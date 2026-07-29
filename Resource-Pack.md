@@ -41,7 +41,7 @@ pack:
   hide-vanilla-level-text: true
 ```
 
-![Vanilla hidden](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/04-vanilla-hidden.png)
+![Vanilla hidden](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/vanilla-hidden.png)
 
 One caveat: if you send other resource packs too, one of them can put those sprites back. If hidden
 things reappear, `resource-pack.position` is the setting to change.

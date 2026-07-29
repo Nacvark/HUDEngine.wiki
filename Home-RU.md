@@ -11,7 +11,7 @@
 `plugins/HUDEngine/` пример HUD и компилирует его, чтобы на экране что-то было ещё до того, как вы
 начнёте настраивать.
 
-![Стартовый HUD](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/02-starter.png)
+![Стартовый HUD](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/starter-hud.png)
 
 Пак собирается в `plugins/HUDEngine/build/HUDEngine.zip`. Игрокам он пока не отправляется — это
 единственное решение, которое нужно принять, и оно на странице [Ресурспак](Resource-Pack-RU).

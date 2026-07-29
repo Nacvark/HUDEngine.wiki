@@ -41,7 +41,7 @@ pack:
   hide-vanilla-level-text: true
 ```
 
-![Ванильный HUD скрыт](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/04-vanilla-hidden.png)
+![Ванильный HUD скрыт](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/vanilla-hidden.png)
 
 Оговорка: если вы отправляете и свои ресурспаки, один из них может вернуть спрятанное обратно. Если
 скрытое появилось снова — меняйте `resource-pack.position`.

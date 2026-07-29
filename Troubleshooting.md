@@ -14,7 +14,7 @@ layouts/main -> images -> 1: refers to "barr", which no file in images/ defines.
 Read it as a path: the file `layouts/main.yml`, the `images` section, entry `1`. Typos get a
 suggestion; the engine compares against what you actually defined.
 
-![Validation error](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/06-error.png)
+![Validation error](https://raw.githubusercontent.com/Nacvark/HUDEngine/main/docs/img/validation-error.png)
 
 A failed compile does not take the plugin down. `/hudengine reload` still works, so you can fix the
 file and reload rather than restart.
