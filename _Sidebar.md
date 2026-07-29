@@ -15,7 +15,7 @@
 **Русский**
 
 - [Установка](Установка)
-- [Из чего состоит HUD](HUD-Format-RU)
+- [Создание HUD](Создание HUD)
 - [Шрифты](Fonts-RU)
 - [config.yml](Configuration-RU)
 - [Ресурспак](Resource-Pack-RU)
