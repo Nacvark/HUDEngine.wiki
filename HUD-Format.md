@@ -206,15 +206,39 @@ The basic values need nothing else: no code, no API, all handled inside the engi
 
 ## Player head
 
+The player's own face, drawn from their skin. Nothing goes into the resource pack and no other
+plugin is involved — the engine fetches the skin itself.
+
+Two steps. Define the head in `heads/`:
+
 ```yaml
 # heads/face.yml
 face:
   pixel: 2       # screen pixels per skin pixel, so 2 gives a 16x16 face
 ```
 
-The face comes from the player's own skin. On an offline-mode server there is no skin to fetch and a
-built-in face is drawn instead — unless something like SkinRestorer is providing one, in which case
-it works normally.
+Then place it in a layout, the same way as an image or a text:
+
+```yaml
+# layouts/test.yml
+test:
+  x: 0
+  y: 0
+  heads:
+    1:
+      name: face   # the key from heads/
+      x: 0
+      y: 0
+      layer: 2
+```
+
+That is all of it. `pixel` is the only setting the head itself has: `1` gives an 8x8 face, `2` a
+16x16, `3` a 24x24.
+
+The face is the skin's 8x8 head texture with the hat layer composited on top, so hats and hair show.
+On an offline-mode server there is no skin to fetch and a built-in face is drawn instead — unless
+something like SkinRestorer is providing one, in which case it works normally. Skin downloading can
+be turned off entirely with `skins.enabled: false` in [config.yml](Configuration).
 
 ## Compass
 
