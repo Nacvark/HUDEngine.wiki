@@ -19,6 +19,7 @@ pack, the server sends it, and the HUD appears.
 | [Fonts](Fonts) | using your own TTF, and which fonts survive eight pixels |
 | [config.yml](Configuration) | every option the plugin itself takes |
 | [Resource pack](Resource-Pack) | getting the pack to players, hiding the vanilla HUD |
+| [Merging with ItemsAdder](ItemsAdder) | sending the HUD inside ItemsAdder's pack |
 | [Boss bars](Boss-Bars) | sharing the screen with other plugins that use boss bars |
 | [Commands](Commands) | commands and permissions |
 | [Performance](Performance) | what costs what, and the one setting worth touching |
@@ -35,6 +36,7 @@ pack, the server sends it, and the HUD appears.
 | [Добавление шрифтов](Добавление-шрифтов) | свой TTF и какие шрифты выживают на восьми пикселях |
 | [Настройка config.yml](Настройка-config.yml) | все настройки самого плагина |
 | [Раздача ресурспака](Раздача-ресурспака) | как пак попадает к игрокам, скрытие ванильного HUD |
+| [Слияние с ItemsAdder](Слияние-с-ItemsAdder) | HUD внутри пака ItemsAdder |
 | [Боссбары](Боссбары) | соседство с другими плагинами, использующими боссбары |
 | [Команды](Команды) | команды и права |
 | [Производительность](Производительность) | что чего стоит и какую настройку имеет смысл трогать |

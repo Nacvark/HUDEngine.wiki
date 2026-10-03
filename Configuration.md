@@ -5,7 +5,8 @@
 Everything the plugin itself is set by. HUD content is not here — that lives in the folders described
 on [How a HUD is built](HUD-Format).
 
-`/hudengine reload` picks up every option on this page.
+`/hudengine reload` picks up every option on this page except `enabled`, `starter-hud` and `metrics`,
+which are read once at startup.
 
 ## General
 
@@ -40,6 +41,7 @@ past a hundred players. See [Performance](Performance).
 | `extra-chars` | `""` | characters added to every font beyond the scripts it declares, for symbols outside any alphabet: `"⚔✦❤"` |
 | `output` | `""` | where to write the pack. Empty means `build/HUDEngine.zip`. Point it at a web server's directory to serve from there |
 | `write-tree` | `false` | also write the pack unpacked, for inspection |
+| `export-folder` | `""` | a copy of `assets/` for plugins that build their own pack, such as ItemsAdder. Empty means off. Since 1.1. See [Merging with ItemsAdder](ItemsAdder) |
 | `write-manifest` | `true` | write `build/manifest.json` describing what compiled. This is where you find element keys for the [API](API) |
 
 Leave the format range alone unless you have a reason to narrow it. One archive serves every version

@@ -13,13 +13,13 @@ HUD своими данными или управлять им.
 <dependency>
     <groupId>io.github.nacvark</groupId>
     <artifactId>hudengine-api</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <scope>provided</scope>
 </dependency>
 ```
 
 ```kotlin
-compileOnly("io.github.nacvark:hudengine-api:1.0.0")
+compileOnly("io.github.nacvark:hudengine-api:1.1.0")
 ```
 
 Затем объявите плагин в `plugin.yml`:

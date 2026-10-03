@@ -13,13 +13,13 @@ Only `hudengine-api` is published; it carries interfaces and no implementation.
 <dependency>
     <groupId>io.github.nacvark</groupId>
     <artifactId>hudengine-api</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <scope>provided</scope>
 </dependency>
 ```
 
 ```kotlin
-compileOnly("io.github.nacvark:hudengine-api:1.0.0")
+compileOnly("io.github.nacvark:hudengine-api:1.1.0")
 ```
 
 Then declare the plugin in `plugin.yml`:

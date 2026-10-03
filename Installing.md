@@ -24,11 +24,8 @@ pack, no different from what a player would receive.
 `/hudengine reload`.
 
 A reload picks up every HUD config — `huds/`, `layouts/`, `images/`, `texts/`, `heads/`, `compasses/`,
-`points/` — and from `config.yml` the whole `pack` section, `hide-vanilla-hud`, `huds.default`,
-`compass` and `language`.
-
-A server restart is only needed for `huds.tick-period`, `huds.disable-for-bedrock`, `skins`,
-`resource-pack` and `metrics`, which are read once at startup.
+`points/` — and every option in `config.yml` except `enabled`, `starter-hud` and `metrics`, which are
+read once at startup. Before 1.1, `tick-period`, `skins` and `resource-pack` needed a restart too.
 
 _Note: text and X positions update immediately, while images, fonts and Y positions need a new
 resource pack, which means the player has to rejoin. Horizontal placement is worked out as the HUD is
@@ -45,6 +42,7 @@ the first time, say — also means a new pack: the old one carries no glyph for 
 | [Fonts](Fonts) | using your own TTF, and which fonts survive eight pixels |
 | [config.yml](Configuration) | every option the plugin itself takes |
 | [Resource pack](Resource-Pack) | getting the pack to players, hiding the vanilla HUD |
+| [Merging with ItemsAdder](ItemsAdder) | sending the HUD inside ItemsAdder's pack |
 | [Boss bars](Boss-Bars) | sharing the screen with other plugins that use boss bars |
 | [Commands](Commands) | commands and permissions |
 | [Performance](Performance) | what costs what, and the one setting worth touching |
