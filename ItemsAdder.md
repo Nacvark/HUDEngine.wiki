@@ -50,12 +50,12 @@ merged last wins and the other stops working, with no error from either plugin.
 ## One version per pack
 
 HUDEngine's own pack serves every client from 1.21.4 to 26.3 by carrying a shader for each, in
-overlay folders the client picks between. ItemsAdder takes `assets/` and leaves those folders
-behind, so the export carries a single shader: the one for the server's own Minecraft version.
+overlay folders the client picks between. Not every merging plugin carries another plugin's
+overlays over, so the export puts a single shader in `assets/`: the one for the server's own
+Minecraft version.
 
 Players joining with a different client version — through ViaVersion, for instance — will not see
-the HUD. That is the same limit ItemsAdder's own pack has. The console names the version the export
-was built for:
+the HUD. The console names the version the export was built for:
 
 ```
 Exporting assets to plugins/ItemsAdder/contents/hudengine/resourcepack with the shader for Minecraft 1.21.11.
