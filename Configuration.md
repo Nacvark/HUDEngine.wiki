@@ -16,6 +16,7 @@ which are read once at startup.
 | `language` | `en` | language of console and command messages. `en` or `ru` |
 | `starter-hud` | `true` | writes the example HUD on first start. Once `huds/` holds anything, this never fires again |
 | `metrics` | `true` | anonymous usage statistics through bStats. See [below](#metrics) |
+| `update-check` | `true` | checks GitHub at startup and once a day for a newer HUDEngine release and says so in the console, a day after the release comes out. GitHub sees the request and the installed version; nothing else is sent |
 
 ## huds
 
