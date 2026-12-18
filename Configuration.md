@@ -35,7 +35,7 @@ past a hundred players. See [Performance](Performance).
 |---|---|---|
 | `namespace` | `hudengine` | namespace for generated fonts and textures. Change only on a collision |
 | `description` | `HUDEngine resource pack` | what players see in the pack list |
-| `min-format` / `max-format` | `46` / `99` | the resource pack format range the archive declares. `46` is 1.21.4 |
+| `min-format` / `max-format` | `46` / `104` | the resource pack format range the archive declares. `46` is 1.21.4, `104` is 26.4. Commented out by default, so the installed plugin sets the range |
 | `boss-bar-color` | `yellow` | which colour the HUD rides on. See [Boss bars](Boss-Bars) |
 | `boss-bar-line` | `1` | which boss bar line the HUD is built for. See [Boss bars](Boss-Bars) |
 | `extra-chars` | `""` | characters added to every font beyond the scripts it declares, for symbols outside any alphabet: `"⚔✦❤"` |

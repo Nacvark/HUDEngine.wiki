@@ -49,7 +49,7 @@ merged last wins and the other stops working, with no error from either plugin.
 
 ## One version per pack
 
-HUDEngine's own pack serves every client from 1.21.4 to 26.3 by carrying a shader for each, in
+HUDEngine's own pack serves every client from 1.21.4 to 26.4 by carrying a shader for each, in
 overlay folders the client picks between. Not every merging plugin carries another plugin's
 overlays over, so the export puts a single shader in `assets/`: the one for the server's own
 Minecraft version.

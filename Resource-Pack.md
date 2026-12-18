@@ -56,10 +56,10 @@ things reappear, `resource-pack.position` is the setting to change.
 
 ## One pack, every version
 
-A single archive serves Minecraft 1.21.4 through 26.3. The client picks what applies to it through
+A single archive serves Minecraft 1.21.4 through 26.4. The client picks what applies to it through
 pack overlays, so there is nothing to choose and nothing to build twice.
 
-This matters because Mojang rewrote the text shader four times in that range and renamed it once.
+This matters because Mojang rewrote the text shader five times in that range and renamed it once.
 The pack carries a variant for each and declares the format range each one covers. Formats below 65
 also need the older `supported_formats` spelling, which the pack emits alongside the new one.
 
